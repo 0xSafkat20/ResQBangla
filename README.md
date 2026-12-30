@@ -85,6 +85,3 @@ No automated test suite or CI workflow is configured in this repository yet.
 3. Public district status pages.
 4. Tests and CI (GitHub Actions).
 
----
-
-Built by [Safkat Khan](https://github.com/0xSafkat20).
